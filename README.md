@@ -1,9 +1,13 @@
 <p align="center">
-  <img src="./assets/night.svg" width="460" align="middle" alt="mwkim04 · 달빛 아래 도시를 바라보는 고양이" />
-  <img width="292" align="middle" src="https://github-readme-stats-fast.vercel.app/api/streak?username=mwkim04&amp;bg_color=0e1830&amp;hide_border=true&amp;border_radius=14&amp;title_color=6be8d1&amp;text_color=e0eafa&amp;icon_color=9ba9ff&amp;ring_color=6be8d1" alt="전체 기여 수와 현재 및 최장 연속 기여 일수" />
+  <picture>
+    <source media="(max-width: 767px)" srcset="./assets/compact.svg" />
+    <img width="740" src="./assets/overview.svg" alt="mwkim04 · 2026년 12월 27일 기준 커밋 3,868개 · JavaScript 60.3%, HTML 11.1%, CSS 10.4%, Swift 8.6%, TypeScript 6.8%, 기타 2.8%" />
+  </picture>
 </p>
 
-<p align="center">
-  <img width="377" align="middle" src="https://github-readme-stats-fast.vercel.app/api?username=mwkim04&amp;bg_color=0e1830&amp;hide_border=true&amp;border_radius=14&amp;title_color=6be8d1&amp;text_color=e0eafa&amp;icon_color=9ba9ff&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;custom_title=GitHub%20Stats&amp;card_width=352&amp;hide=prs,issues,contribs&amp;line_height=32" alt="공개 저장소의 스타와 커밋 수" />
-  <img width="375" align="middle" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=mwkim04&amp;bg_color=0e1830&amp;hide_border=true&amp;border_radius=14&amp;title_color=6be8d1&amp;text_color=e0eafa&amp;icon_color=9ba9ff&amp;layout=compact&amp;langs_count=4&amp;card_width=350&amp;custom_title=Languages" alt="공개 저장소에서 가장 많이 사용한 언어" />
-</p>
+<details>
+  <summary>Contribution streak</summary>
+  <p align="center">
+    <img width="360" src="https://github-readme-stats-fast.vercel.app/api/streak?username=mwkim04&amp;bg_color=101012&amp;hide_border=true&amp;border_radius=14&amp;title_color=ff763e&amp;text_color=f7f7f4&amp;icon_color=ffc764&amp;ring_color=ff763e" alt="전체 기여 수와 현재 및 최장 연속 기여 일수" />
+  </p>
+</details>

@@ -1,7 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 767px)" srcset="./assets/ridge-mobile.svg" />
-    <img width="740" src="./assets/ridge.svg" alt="2026년 12월 27일 기준 최근 1년 기여 4,093건 · 전체 기간 커밋 검색 3,868건 · JavaScript 60.3%, HTML 11.1%, CSS 10.4%, Swift 8.6%, TypeScript 6.8%, 기타 2.8%" />
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="./assets/valley-mobile-still.svg" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/valley-still.svg" />
+    <source media="(max-width: 767px)" srcset="./assets/valley-mobile.svg" />
+    <img width="740" src="./assets/valley.svg" alt="2026년 12월 27일 기준 최근 1년 기여 4,093건 · 전체 기간 커밋 검색 3,868건 · JavaScript 60.3%, HTML 11.1%, CSS 10.4%, Swift 8.6%, TypeScript 6.8%, 기타 2.8%" />
   </picture>
 </p>
 
